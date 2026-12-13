@@ -1,61 +1,44 @@
 ## Hello / Hola / Bonjour 👋
 
-<!--
-**renefs/renefs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm René, a **Senior Software Engineer** based in the Geneva area with 15+ years of experience building and operating production web platforms, distributed systems, and real-time media services, including 12 years at **CERN**.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-Hi, I’m René. I have 15+ years of experience developing software where reliability is the priority. My career moved from building commercial web platforms to designing the global multimedia systems used at CERN ⚛️.
-
-While my primary contributions occur within my professional role, I try to remain active in the community by exploring new technologies through side projects and contributing to open-source software.
+I work end to end across **Python**, **React**, **TypeScript**, **Docker**, and **OpenShift / Kubernetes**, from API design and asynchronous workflows to monitoring, migrations, and production reliability.
 
 <div align="center">
+  <a href="https://renefernandez.com" target="_blank">
+    <img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" />
+  </a>
   <a href="https://www.linkedin.com/in/rene-fernandez/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
 
 <hr>
 
-<br>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,electron,python,flask,django,postgres,mysql,redis,docker,html,css,git,gitlab,nginx,openshift,sentry,vite,wordpress,linux,apple&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,ts,js,react,vite,postgres,mysql,redis,docker,kubernetes,openshift,nginx,linux,git,gitlab,githubactions,grafana,sentry,electron&perline=11" alt="Tech Stack" />
 </p>
 
 <hr>
 
-### I'm working on
+### Featured Projects
 
-* ⏱️ [Limitly](https://github.com/renefs/limitly) - Chrome browser extension that limits the time you spend on websites
-* 💌 [Gmail Auto Dark Mode](https://github.com/renefs/gmail-auto-dark-mode) - Chrome browser extension that applies a dark theme to Gmail when your OS is in dark mode
-* 🍽️ [Cociplan](https://github.com/renefs/cociplan) - Create diverse lunch and dinner menus using your own recipes
+* 🍽️ **[Cociboard](https://github.com/renefs/cociboard)**: Weekly menu and recipe planner built with `FastAPI`, `SQLModel`, `React 19`, `TypeScript`, and `Docker`.
+* 📝 **[Daily Worklogs](https://github.com/renefs/daily-worklogs)**: Local-first desktop worklog app built with `TypeScript`, `React`, `Electron`, `Mantine`, `Vitest`, and `Playwright`.
+* 🦉 **[Buho Stocks](https://github.com/renefs/buho-stocks)**: Open-source stocks and dividends portfolio manager for Buy & Hold investors (`Python`, `Django`, `React`, `TypeScript`, `Docker`; maintenance mode).
 
-### Other projects
+### Browser Extensions & Utilities
 
-* 🦉 [Buho Stocks](https://github.com/renefs/buho-stocks) - Stocks and dividends portfolio manager
-* 🚙 [Covoitu-bot](https://github.com/renefs/covoitu-bot) - Collaborative Telegram bot for tracking shared carpooling trips and rotations
+* 🌙 **[Gmail Auto Dark Mode](https://github.com/renefs/gmail-auto-dark-mode)**: Chrome extension that syncs Gmail's theme with your OS light/dark preference.
+* ⏱️ **[Limitly](https://github.com/renefs/limitly)**: Chrome extension to set daily time limits on specific websites.
+* 🚙 **[Covoitu-bot](https://github.com/renefs/covoitu-bot)**: Telegram bot for tracking shared carpooling trips and rotations (`Python`, `Flask`, `Redis`, `Kubernetes`).
 
-### Open source contributions
+### Open Source & Production Platforms
 
-* 🔵 [Indico](https://github.com/indico/indico) - A conference management tool created at CERN.
-* 🍜 [Newdle](https://github.com/indico/newdle) - A collective meeting scheduling application built at CERN.
-* 📹 [zoom-python-client](https://github.com/renefs/zoom-python-client) - An API client for Zoom written in Python.
-* ☎️ [CERNPhone Desktop](https://github.com/renefs/desktop-phone-app) - A softphone app for Windows, macOS and Linux developed at CERN.
-* 📱 CERNPhone Mobile - A softphone app for Android and iOS developed at CERN using React Native.  
+* 📹 **[zoom-python-client](https://github.com/cern-vc/zoom-python-client)**: Python API client and OAuth lifecycle library published on PyPI and used in production at CERN.
+* 🎬 **[cern-paella-plugins](https://github.com/cern-vc/cern-paella-plugins)** & **[CERN Live](https://live.cern)**: Custom video player plugins (npm) and CERN's live-streaming platform.
+* 🔵 **[Indico](https://github.com/indico/indico)** & 🍜 **[Newdle](https://github.com/indico/newdle)**: Upstream contributions to CERN's open-source event management and scheduling platforms.
 
-### Archived projects
+---
 
-* 📆 [Whenapp](https://github.com/renefs/whenapp) - Remember the most important moments of your life
-* 💽 [Codesnug](https://github.com/renefs/codesnug) - Web-based repository for storing, organizing, and sharing reusable code snippets
-* 🖊️ [Post-Off](https://github.com/renefs/Post-Off) - Wordpress client for MacOS X 
+*Earlier experiments and archived side projects (from macOS/Objective-C apps to developer utilities like [Codesnug](https://github.com/renefs/codesnug), [Whenapp](https://github.com/renefs/whenapp), and [Post-Off](https://github.com/renefs/Post-Off)) remain in my [repositories](https://github.com/renefs?tab=repositories) as a record of 15+ years of building and experimenting across stacks.*
